@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Grosir Nusantara - Supplier Fashion Berkualitas</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container navbar-content">
+      <div class="logo">
+        <h1>FGN</h1>
+        <span>Fashion Grosir Nusantara</span>
+      </div>
+      <div class="nav-right">
+        <div class="search-box">
+          <input type="text" placeholder="Cari produk..." id="searchInput">
+          <button class="search-btn">🔍</button>
+        </div>
+        <a href="https://wa.me/6281234567890" class="btn-whatsapp" target="_blank">
+          💬 WhatsApp
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO BANNER -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h2 class="hero-title">Supplier Fashion Berkualitas</h2>
+        <p class="hero-description">Temukan berbagai produk fashion pilihan dengan harga grosir langsung dari supplier untuk reseller, toko, dan distributor di seluruh Indonesia.</p>
+        <div class="hero-buttons">
+          <a href="#produk" class="btn btn-primary">Lihat Produk</a>
+          <a href="https://wa.me/6281234567890" class="btn btn-secondary" target="_blank">Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATEGORI -->
+  <section class="kategori-section">
+    <div class="container">
+      <h3 class="section-title">Kategori Produk</h3>
+      <div class="kategori-grid" id="kategoriContainer">
+        <!-- Kategori akan di-render oleh JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUK -->
+  <section class="produk-section" id="produk">
+    <div class="container">
+      <h3 class="section-title">Produk Terbaru</h3>
+      <div class="produk-grid" id="produkContainer">
+        <!-- Produk akan di-render oleh JavaScript -->
+      </div>
+    </div>
+  </section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+  <div class="container">
+    <h3 class="section-title">Pertanyaan Umum</h3>
+    <div class="faq-container">
+      
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-text">Apakah bisa untuk reseller?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Ya, kami sangat mendukung reseller. Harga yang tertera sudah merupakan harga grosir untuk reseller. Semakin banyak order, semakin baik harga yang bisa kami berikan.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-text">Berapa Minimal Order (MOQ)?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>MOQ bervariasi tergantung produk, biasanya antara 6-24 pcs per produk. Detail MOQ tertera di setiap produk. Untuk order dalam jumlah besar, silakan hubungi kami untuk harga khusus.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-text">Apakah bisa kirim ke luar kota?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Ya, kami siap kirim ke seluruh Indonesia melalui ekspedisi terpercaya seperti JNE, J&T, SiCepat, dan lainnya. Ongkos kirim ditanggung pembeli.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-text">Apakah menerima dropship?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Ya, kami menerima dropship. Kami bisa kirim langsung ke alamat customer Anda tanpa mencantumkan identitas kami. Silakan konfirmasi saat order.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-text">Bagaimana cara order?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Pilih produk yang Anda inginkan, klik "Lihat Detail" lalu "Pesan via WhatsApp". Tim kami akan membantu proses order dan konfirmasi ketersediaan stok.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          <span class="faq-text">Apakah produk original dan berkualitas?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Ya, semua produk kami melalui quality control ketat sebelum dikirim. Kami bekerja sama dengan supplier terpercaya dan memberikan garansi kualitas untuk setiap produk.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- TENTANG KAMI -->
+  <section class="tentang-section">
+    <div class="container">
+      <h3 class="section-title">Tentang Kami</h3>
+      <div class="tentang-content">
+        <p class="tentang-description">Fashion Grosir Nusantara merupakan supplier fashion yang menyediakan berbagai produk berkualitas untuk reseller, toko, dan distributor di seluruh Indonesia. Kami berkomitmen memberikan harga grosir terbaik dengan kualitas premium.</p>
+        <div class="keunggulan-grid">
+          <div class="keunggulan-card">
+            <div class="keunggulan-icon">✓</div>
+            <h4>Produk Berkualitas</h4>
+            <p>Material pilihan dengan standar tinggi</p>
+          </div>
+          <div class="keunggulan-card">
+            <div class="keunggulan-icon">✓</div>
+            <h4>Harga Grosir</h4>
+            <p>Harga kompetitif untuk reseller</p>
+          </div>
+          <div class="keunggulan-card">
+            <div class="keunggulan-icon">✓</div>
+            <h4>Pengiriman Cepat</h4>
+            <p>Siap kirim seluruh Indonesia</p>
+          </div>
+          <div class="keunggulan-card">
+            <div class="keunggulan-icon">✓</div>
+            <h4>Respon Cepat</h4>
+            <p>Tim siap membantu 24/7</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3>FGN</h3>
+          <p>Fashion Grosir Nusantara</p>
+        </div>
+        <div class="footer-info">
+          <div class="footer-item">
+            <strong>Alamat</strong>
+            <p>Jl. Tekstil No. 123, Jakarta</p>
+          </div>
+          <div class="footer-item">
+            <strong>Kontak</strong>
+            <p>📱 0812-3456-7890</p>
+            <p>✉️ info@fashiongrosir.com</p>
+          </div>
+          <div class="footer-item">
+            <strong>Jam Operasional</strong>
+            <p>Senin - Sabtu: 08:00 - 17:00</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Fashion Grosir Nusantara. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+<!-- MODAL DETAIL PRODUK -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <div class="modal-body">
+      <div class="modal-image">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <div class="modal-kategori" id="modalKategori"></div>
+        <h2 class="modal-nama" id="modalNama"></h2>
+        <div class="modal-harga">
+          <span class="harga" id="modalHarga"></span>
+          <span class="harga-coret" id="modalHargaCoret"></span>
+        </div>
+        <p class="modal-deskripsi" id="modalDeskripsi"></p>
+        <div class="modal-specs">
+          <div class="spec-item">
+            <strong>MOQ:</strong>
+            <span id="modalMOQ"></span>
+          </div>
+          <div class="spec-item">
+            <strong>Kategori:</strong>
+            <span id="modalKategoriText"></span>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-full" onclick="orderViaWhatsApp()">
+          💬 Pesan via WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

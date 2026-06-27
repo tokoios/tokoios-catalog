@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fgn-001",
+    "nama": "Kaos Oversize Premium",
+    "kategori": "kaos",
+    "harga": 45000,
+    "harga_coret": 75000,
+    "moq": 12,
+    "deskripsi": "Kaos oversize bahan cotton combed 30s, nyaman dipakai sehari-hari.",
+    "gambar": "images/produk/kaos-1.webp"
+  },
+  {
+    "id": "fgn-002",
+    "nama": "Kemeja Linen Casual",
+    "kategori": "kemeja",
+    "harga": 85000,
+    "harga_coret": 120000,
+    "moq": 6,
+    "deskripsi": "Kemeja linen premium, cocok untuk acara casual maupun formal.",
+    "gambar": "images/produk/kemeja-1.webp"
+  },
+  {
+    "id": "fgn-003",
+    "nama": "Jaket Hoodie Fleece",
+    "kategori": "jaket",
+    "harga": 95000,
+    "harga_coret": 150000,
+    "moq": 12,
+    "deskripsi": "Hoodie fleece tebal, hangat dan nyaman.",
+    "gambar": "images/produk/jaket-1.webp"
+  },
+  {
+    "id": "fgn-004",
+    "nama": "Celana Cargo Premium",
+    "kategori": "celana",
+    "harga": 75000,
+    "harga_coret": 110000,
+    "moq": 12,
+    "deskripsi": "Celana cargo dengan banyak saku, bahan canvas tebal.",
+    "gambar": "images/produk/celana-1.webp"
+  },
+  {
+    "id": "fgn-005",
+    "nama": "Dress Floral Elegant",
+    "kategori": "dress",
+    "harga": 120000,
+    "harga_coret": 180000,
+    "moq": 6,
+    "deskripsi": "Dress motif floral dengan bahan chiffon premium.",
+    "gambar": "images/produk/dress-1.webp"
+  },
+  {
+    "id": "fgn-006",
+    "nama": "Hijab Pashmina Premium",
+    "kategori": "hijab",
+    "harga": 35000,
+    "harga_coret": 55000,
+    "moq": 24,
+    "deskripsi": "Hijab pashmina bahan voal premium, jatuh dan tidak mudah kusut.",
+    "gambar": "images/produk/hijab-1.webp"
+  },
+  {
+    "id": "fgn-007",
+    "nama": "Tas Tote Bag Canvas",
+    "kategori": "tas",
+    "harga": 55000,
+    "harga_coret": 85000,
+    "moq": 12,
+    "deskripsi": "Tote bag canvas tebal dengan desain minimalis.",
+    "gambar": "images/produk/tas-1.webp"
+  },
+  {
+    "id": "fgn-008",
+    "nama": "Sepatu Sneakers Classic",
+    "kategori": "sepatu",
+    "harga": 150000,
+    "harga_coret": 250000,
+    "moq": 6,
+    "deskripsi": "Sneakers classic dengan sol empuk.",
+    "gambar": "images/produk/sepatu-1.webp"
+  }
+]

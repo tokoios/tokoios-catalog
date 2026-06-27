@@ -1,0 +1,10 @@
+[
+  { "id": "kaos", "nama": "Kaos", "icon": "👕", "jumlah": 12 },
+  { "id": "kemeja", "nama": "Kemeja", "icon": "👔", "jumlah": 8 },
+  { "id": "jaket", "nama": "Jaket", "icon": "🧥", "jumlah": 10 },
+  { "id": "celana", "nama": "Celana", "icon": "👖", "jumlah": 15 },
+  { "id": "dress", "nama": "Dress", "icon": "👗", "jumlah": 9 },
+  { "id": "hijab", "nama": "Hijab", "icon": "🧕", "jumlah": 20 },
+  { "id": "tas", "nama": "Tas", "icon": "👜", "jumlah": 7 },
+  { "id": "sepatu", "nama": "Sepatu", "icon": "👟", "jumlah": 11 }
+]
